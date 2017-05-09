@@ -2,10 +2,6 @@ Welcome to the ethree wiki!
 
 These are detailed instructions to run this site locally
 
-# YOR Sample Site
-
-To get this site up an running in your local please have the following installed before proceeding.
-
 ### Homebrew
 - [HomeBrew](https://brew.sh/) `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
