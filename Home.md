@@ -1,6 +1,8 @@
 Welcome to the ethree wiki!
 
-These are detailed instructions to run this site locally
+These are detailed instructions to run this site locally.
+
+#### Please have the following installed and configured
 
 ### Homebrew
 - [HomeBrew](https://brew.sh/) `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
