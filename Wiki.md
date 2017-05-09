@@ -139,6 +139,20 @@ Create a vhost.d directory in root
 
 Add your local site info to vhost.d
 
+`$ touch vhost.d/ethree`
+
+`$ subl vhost.d/ethree`
+
+```
+<VirtualHost *:80>
+DocumentRoot "/Users/my_user/Sites/ethree"
+ServerName ethree.dev
+</VirtualHost>
+```
+
+You can also create your test site to make sure everything is working 
+so far:
+
 `$ touch vhost.d/mysandbox`
 
 `$ subl vhost.d/mysandbox`
@@ -149,8 +163,6 @@ DocumentRoot "/Users/my_user/Sites/mysandbox"
 ServerName mysandbox.dev
 </VirtualHost>
 ```
-
-Create your test site
 
 `$ mkdir Sites/mysandbox`
 
@@ -164,7 +176,10 @@ Edit your hosts file
 
 Add the following
 
-`127.0.0.1 mysandbox.dev`
+```
+127.0.0.1 mysandbox.dev
+127.0.0.1 ethree.dev
+```
 
 Example Hosts
 ```
@@ -179,6 +194,7 @@ Example Hosts
 ::1             localhost
 
 127.0.0.1    mysandbox.dev
+127.0.0.1    ethree.dev
 ```
 Save your changes and restart Apache $ sudo apachectl restart
 
@@ -275,8 +291,15 @@ Install registry rebuild `$ drush dl registry_rebuild`
 ### Install Sass
 `$ gem install sass`
 
-#### Finally clone this site:
+### Finally clone this site:
 
 `$ cd Sites`
 
 `$ git clone https://github.com/jqn/ethree.git`
+
+### Import the database tarball with SequelPro or any tool of your choice
+
+### Unzip files tarball and drop the contents into ethree/sites/default
+
+
+
